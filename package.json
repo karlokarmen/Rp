@@ -1,0 +1,14 @@
+{
+  "name": "voidlar-rp-bot",
+  "version": "1.0.0",
+  "description": "Minecraft sunucusu ile entegre Discord botu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "rcon-client": "^4.0.1",
+    "dotenv": "^16.4.5"
+  }
+}
